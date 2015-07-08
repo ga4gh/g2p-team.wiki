@@ -19,6 +19,11 @@ While entitled the 'genotype to phenotype' team, we are concerned with modeling 
   * Recommendations for **controlled vocabularies and ontologies** - develop a suggested set of ontologies to recommend data providers and consumers to utilize and standarize their data for use in Association statements.
   * **Environment** - how to represent and standardize environment, both for patients and derivative samples.
 
+## Looking Ahead
+* **Ethics** - In our current development, we have been currently focusing on PHI-free data, particularly resulting from literature curation and/or computational derivation.  However, there is a longer-term goal to be able to share patient-level association information.  This means that we will need to identify requirements and issues surrounding ethics.  This will be investigated together with the [Ethics and Compliance Working Group](http://genomicsandhealth.org/node/12703)
+* **Reference Server** - We will create an open source working-code demonstration the API, ideally which can underpin real world working implementations.  It will be found [here](https://github.com/ga4gh/server).
+* **Compliance Testing Suite** - In combination with the reference server implementation, we will develop a set of data and tests for any implementations to execute in order to test if their implementation meets a minimal criteria.  These will be defined and documented by this task team.  It will be found [here](https://github.com/ga4gh/compliance).
+
 ## Important Links
 * G2P Avro code: [[genotypephenotype.avdl](https://github.com/ga4gh/schemas/blob/master/src/main/resources/avro/genotypephenotype.avdl)] [[genotypephenotypemethods.avdl](https://github.com/ga4gh/schemas/blob/master/src/main/resources/avro/genotypephenotypemethods.avdl)]
 * Production [schemas](https://github.com/ga4gh/schemas/)
