@@ -21,5 +21,5 @@ While entitled the 'genotype to phenotype' team, we are concerned with modeling 
 
 ## Important Links
 * G2P Avro code: [[genotypephenotype.avdl](https://github.com/ga4gh/schemas/blob/master/src/main/resources/avro/genotypephenotype.avdl)] [[genotypephenotypemethods.avdl](https://github.com/ga4gh/schemas/blob/master/src/main/resources/avro/genotypephenotypemethods.avdl)]
-* Production [schemas]([genotypephenotype.avdl](https://github.com/ga4gh/schemas/)
+* Production [schemas](https://github.com/ga4gh/schemas/)
 * GA4GH [Data Working Group](http://ga4gh.org/#/) and [Global Alliance](http://genomicsandhealth.org/)
