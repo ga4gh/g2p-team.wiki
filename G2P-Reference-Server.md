@@ -56,7 +56,7 @@ The  'entity' query is a type of query-by-example has been deferred.  Challenges
 
 ### Ontology Queries
 
-* The 'ontologySource' is assumed to be equivalent to an Ontologies 'prefix'.  However, no agreement or mechanism exists to align ontologySource to specific.  
+* The 'ontologySource' is assumed to be equivalent to an Ontologies 'prefix'.  However, no agreement or mechanism exists to align the ontologySource string to a specific URI.  
 
 *Recommend:* collapsing ontologySource and identifier into a single field 'ontologyURI' 
 
